@@ -1,0 +1,14 @@
+# hdwallet
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [multi-chain-wallet](https://docs.rs/multi-chain-wallet): v?, 
+
+## Docs
+
+- [hdwallet site](https://hdwallet.wyattau.com/)
+- [Source](https://github.com/WyattAu/hdwallet)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
