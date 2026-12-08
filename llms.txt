@@ -1,10 +1,10 @@
 # hdwallet
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> HD wallet for Rust: BIP32/39/44 derivation with multi-chain address generation (BTC, ETH, SOL, TRON). Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [multi-chain-wallet](https://docs.rs/multi-chain-wallet): v?, 
+- [multi-chain-wallet](https://docs.rs/multi-chain-wallet): v0.3.1, HD wallet for Rust: BIP32/39/44 derivation with multi-chain address generation (BTC, ETH, SOL, TRON)
 
 ## Docs
 
