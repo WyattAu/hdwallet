@@ -7,6 +7,12 @@ all-features = true
 [advisories]
 version = 2
 yanked = "deny"
+# RUSTSEC-2026-0620 (curve25519-dalek AVX-512 scalar-mult bug): ed25519-dalek
+# 2.2.0 pins curve25519-dalek 4.x, whose AVX-512 backend is not compiled (the
+# vulnerable code path is 5.x-gated); no 4.x patch exists. Real fix is the
+# cross-repo dalek-5 chain release (tokenkit et al.), tracked in ROADMAP O-items.
+# Owner: @WyattAu. Review: 2027-02-01. Exit: dalek >= 5.1.0 in the graph.
+ignore = ["RUSTSEC-2026-0620"]
 
 [licenses]
 version = 2
