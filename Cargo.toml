@@ -33,6 +33,11 @@ rlp = "0.5"
 
 [dev-dependencies]
 proptest = "1"
+# Estate security lane EE12: the reachability audit example and its gates
+# consume the sec-kit posture crates (all published at 0.1.0).
+sec-reach = "0.1"
+sec-graph = "0.1"
+sec-inventory = "0.1"
 
 [lints.clippy]
 unwrap_used = "deny"

@@ -1,0 +1,35 @@
+{
+  "fmt": "estate.data",
+  "ver": 1,
+  "kind": "sec-reach.reachability-record",
+  "data": {
+    "advisory": {
+      "id": "RUSTSEC-2026-0620",
+      "package": "curve25519-dalek",
+      "title": "curve25519-dalek AVX-512 scalar-mult bug",
+      "versions_affected": [">= 4.0.0, < 5.0.0"],
+      "gated_on": ["simd_backend"]
+    },
+    "lock_view": {
+      "locked": {"curve25519-dalek": "4.1.3"},
+      "declared_disabled": [["curve25519-dalek", "simd_backend"]],
+      "source": "Cargo.lock at commit 830a4bc"
+    },
+    "surface": {
+      "entry_points": ["btc", "derivation", "eth", "extended_key", "mnemonic", "signing", "signing_prehash", "sol", "tron"],
+      "graph_nodes": 16
+    },
+    "verdict": {
+      "decision": "unreachable",
+      "why": "feature_disabled",
+      "notes": "feature simd_backend is declared disabled"
+    },
+    "hold": {
+      "deny_toml_commit": "830a4bc",
+      "owner": "@WyattAu",
+      "review_by": "2027-02-01",
+      "exit_condition": "curve25519-dalek >= 5.1.0 in the graph"
+    },
+    "precedent": "dalek-D2: the vulnerable AVX-512 backend is not compiled on estate targets; RUSTSEC-2026-0620 is unreachable in practice"
+  }
+}
