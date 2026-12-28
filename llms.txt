@@ -1,0 +1,18 @@
+# hdwallet
+
+> <!-- gen-agents-md v1 managed: begin (regenerate with scripts/gen-agents-md.py) --> Generated 2026-12-09 from engineering-standards/estate.yml.
+
+- [AGENTS.md](AGENTS.md)
+- [REQUIREMENTS.md](REQUIREMENTS.md)
+- [THREAT-MODEL.md](THREAT-MODEL.md)
+- [bip32_vectors.rs](src/bip32_vectors.rs)
+- [btc.rs](src/btc.rs)
+- [derivation.rs](src/derivation.rs)
+- [eth.rs](src/eth.rs)
+- [extended_key.rs](src/extended_key.rs)
+- [lib.rs](src/lib.rs)
+- [signing.rs](src/signing.rs)
+- [sol.rs](src/sol.rs)
+- [tron.rs](src/tron.rs)
+- [bip32_conformance.rs](tests/bip32_conformance.rs)
+- [transaction_signing.rs](tests/transaction_signing.rs)

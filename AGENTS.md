@@ -27,3 +27,16 @@ in the estate-keys skill. Dogfood before writing: `gh search code --owner WyattA
 
 - (lessons that cost real debugging time)
 <!-- end hand-authored -->
+
+## Where the truth lives
+
+| Concern | File |
+|---|---|
+| Contract, hard rules, known traps | `AGENTS.md` |
+| Requirements | `REQUIREMENTS.md` |
+| Crate entry point | `src/lib.rs` |
+| BIP32 derivation and extended keys | `src/derivation.rs`, `src/extended_key.rs` |
+| Chains (BTC, ETH, SOL, Tron) and signing | `src/btc.rs`, `src/eth.rs`, `src/sol.rs`, `src/tron.rs`, `src/signing.rs` |
+| BIP32 conformance vectors | `tests/bip32_conformance.rs`, `src/bip32_vectors.rs` |
+| Transaction-signing suite | `tests/transaction_signing.rs` |
+| Threat model | `THREAT-MODEL.md` |
